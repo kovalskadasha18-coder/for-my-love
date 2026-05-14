@@ -1,0 +1,35 @@
+body {
+    background-color: #000000; /* Черный фон */
+    margin: 0;
+    display: flex;             /* Включаем режим центровки */
+    justify-content: center;   /* Центрируем по горизонтали */
+    align-items: center;       /* Центрируем по вертикали */
+    height: 100vh;             /* Растягиваем на весь экран */
+    color: white;              /* ДЕЛАЕМ ВЕСЬ ТЕКСТ БЕЛЫМ */
+    font-family: serif;
+    overflow: hidden;
+}
+
+#intro {
+    text-align: center;        /* Чтобы строчки текста были друг под другом ровно */
+}
+
+.title {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.my-text {
+    font-size: 20px;
+    color: #ffb3c1;            /* Розовый цвет для твоего личного текста */
+    margin: 15px 0;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
